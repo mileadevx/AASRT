@@ -9,7 +9,7 @@
 # API Clients
 # -----------------------------------------------------------------------------
 shodan==1.31.0              # Shodan API client for security reconnaissance
-requests==2.31.0            # HTTP library for API calls
+requests==2.33.0            # HTTP library for API calls
 urllib3==2.2.0              # HTTP client (requests dependency, pinned for security)
 
 # -----------------------------------------------------------------------------
