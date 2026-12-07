@@ -27,7 +27,7 @@ flake8==7.0.0                   # Linting
 black==24.2.0                   # Code formatting
 isort==5.13.2                   # Import sorting
 mypy==1.8.0                     # Static type checking
-pylint==3.0.3                   # Additional linting
+pylint==4.0.9                   # Additional linting
 
 # -----------------------------------------------------------------------------
 # Security Scanning
