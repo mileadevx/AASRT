@@ -24,7 +24,7 @@ factory-boy==3.3.0              # Test fixtures factory
 # Code Quality
 # -----------------------------------------------------------------------------
 flake8==7.0.0                   # Linting
-black==24.2.0                   # Code formatting
+black==26.10.1                   # Code formatting
 isort==5.13.2                   # Import sorting
 mypy==1.8.0                     # Static type checking
 pylint==3.0.3                   # Additional linting
