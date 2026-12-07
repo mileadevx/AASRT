@@ -41,7 +41,7 @@ rich==13.7.0                # Terminal formatting and progress bars
 # Configuration & Utilities
 # -----------------------------------------------------------------------------
 pyyaml==6.0.2               # YAML configuration parsing
-python-dotenv==1.0.1        # Environment variable management
+python-dotenv==1.2.2        # Environment variable management
 pydantic==2.6.3             # Data validation and settings management
 pydantic-settings==2.2.1    # Pydantic settings management
 validators==0.22.0          # Input validation helpers
