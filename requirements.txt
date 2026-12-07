@@ -55,7 +55,7 @@ cryptography==42.0.5        # Cryptographic operations
 # -----------------------------------------------------------------------------
 # Web Dashboard
 # -----------------------------------------------------------------------------
-streamlit==1.30.0           # Web dashboard framework
+streamlit==1.54.0           # Web dashboard framework
 plotly==5.18.0              # Interactive visualizations
 watchdog==4.0.0             # File system monitoring (streamlit dependency)
 
